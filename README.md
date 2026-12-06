@@ -4,8 +4,6 @@
 
 [Main](https://raw.githubusercontent.com/nikkraft/Nikkraft-VPN/refs/heads/main/MyConfigMain)
 
-[Ultra](https://raw.githubusercontent.com/nikkraft/Nikkraft-VPN/refs/heads/main/MyConfigUltra)
-
 ## Ссылки для скачивания конфигураторов
 Happ https://play.google.com/store/apps/details?id=com.happproxy
 
